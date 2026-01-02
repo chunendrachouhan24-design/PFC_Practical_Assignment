@@ -18,4 +18,14 @@ int main() {
     printf("x = %d, y = %d\n", x, y);
     return 0;
 }
+/*OUTPUT
+Enter two numbers:
+67
+90
+
+Before swapping:
+x = 67, y = 90
+
+After swapping:
+x = 90, y = 67 */
 
